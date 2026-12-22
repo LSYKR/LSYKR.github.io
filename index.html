@@ -2,35 +2,218 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>이세윤 · 이력서 & 포트폴리오</title>
-<meta name="description" content="AWS·Kubernetes 인프라 자동화, 규칙 기반 서비스와 로컬 AI 연동 경험을 담은 이력서와 포트폴리오.">
+<title>이세윤 · 클라우드 및 플랫폼 엔지니어링 포트폴리오</title>
+<meta name="description" content="이세윤의 Microsoft 데이터센터 운영 경험과 AWS Kubernetes 채팅 플랫폼, GreenOps, 티키타카, 졸업나침반 프로젝트를 소개합니다.">
 <meta name="theme-color" content="#173e45">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23173e45'/%3E%3Cpath d='M9 10h14v4H9zm0 8h14v4H9z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261222">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><a class="wordmark" href="#intro">이세윤<span>PORTFOLIO</span></a><div class="top-actions"><button class="print" type="button" onclick="window.print()">이력서 인쇄</button></div></header>
 <div class="page">
-<aside class="rail"><div class="rail-inner"><p class="rail-label">RESUME & WORK</p><nav aria-label="페이지 탐색"><a href="#intro" class="active">소개<span>01</span></a><a href="#experience">경력<span>02</span></a><a href="#projects">프로젝트<span>03</span></a><a href="#skills">기술<span>04</span></a><a href="#education">학력·교육<span>05</span></a><a href="#certifications">자격증<span>06</span></a></nav></div></aside>
+<aside class="rail"><div class="rail-inner"><p class="rail-label">RESUME & WORK</p><nav aria-label="페이지 탐색"><a href="#intro" class="active" aria-current="location">소개<span>01</span></a><a href="#experience">경력<span>02</span></a><a href="#projects">프로젝트<span>03</span></a><a href="#skills">기술<span>04</span></a><a href="#education">학력·교육<span>05</span></a><a href="#certifications">자격증<span>06</span></a></nav></div></aside>
 <main id="main">
-<section id="intro" class="intro"><p class="eyebrow">ENGINEERING PORTFOLIO</p><h1>문제를 단계적으로 분석하고,<br><em>근거를 바탕으로</em> 해결해 나갑니다.</h1><p class="lede">인프라를 코드로 구성하고 운영 상태를 관측합니다.<br>규칙 기반 서비스에 로컬 AI를 연결하고, 장애와 복구를 확인합니다.</p><div class="intro-lines"><p><span>01</span>AWS 인프라 자동화와 Kubernetes 배포·확장·관측 경험</p><p><span>02</span>판정 규칙과 LLM 설명을 분리한 서비스 설계</p><p><span>03</span>작업 이력 기반 점검 개선과 장애·재시작 검증</p></div><div class="contacts"><a href="mailto:zhzhzhgkgk@naver.com">zhzhzhgkgk@naver.com</a><a href="https://github.com/LSYKR" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://app.notion.com/p/3dd0dab12212801cabf6c1a87b7723f8" target="_blank" rel="noopener noreferrer">Notion</a></div></section>
-<section id="experience"><div class="section-head"><h2>경력</h2><span>EXPERIENCE</span></div><article class="experience"><div class="experience-top"><div><h3>Microsoft Korea</h3><p>Datacenter Technician Intern · CO+I / 부산</p></div><span class="date">2026.02 — 2026.05</span></div><p class="experience-text">하이퍼스케일러 데이터센터에서 근무하며 작업 티켓 기반으로 서버 Break/Fix(점검·유지보수), Decommission(철거), Physical Audit(자산 점검)을 수행했습니다. SOP와 안전 절차에 따라 실제 장비 상태와 자산 정보를 확인했습니다.</p><div class="metric"><strong>4.7<span>배</span></strong><div><b>Physical Audit 작업 효율 개선</b><p>전체 Rack 반복 점검을 주간 작업 티켓의 장비 이력 기반 점검으로 변경하도록 제안·적용했습니다.</p></div></div></article><article class="experience secondary"><div class="experience-top"><div><h3>Nike Korea</h3></div><span class="date">2024.01 — 2025.08</span></div></article></section>
-<section id="projects"><div class="section-head"><h2>프로젝트</h2><span>SELECTED WORK / 03</span></div>
-<article class="project"><div class="project-title"><div><p class="project-kind">개인 재구축 · 클라우드 / 플랫폼</p><h3>AWS Kubernetes 채팅 플랫폼</h3></div><p class="date">2026.10</p></div><p class="project-desc">MQTT 채팅을 AWS 멀티노드 Kubernetes에 배포하고, 부하에 따른 확장과 축소를 관측합니다.</p><div class="facts"><div><span>역할 / 범위</span><p>개인 재구축<br>앱 보완·인프라·배포·관측</p></div><div><span>클러스터 구성</span><p>EC2 <strong>3대</strong> · K3s<br>Control Plane 1 + Worker 2</p></div><div><span>자동 확장</span><p>Backend <strong>2–6 Pod</strong><br>CPU 기준 HPA</p></div></div><div class="contributions"><h4>핵심 기여</h4><ul><li>Terraform으로 AWS 네트워크·EC2·EBS를 구성하고, Ansible로 K3s 설치·노드 참여·애플리케이션 배포를 연결했습니다.</li><li>DB Worker를 Private Subnet에 배치하고, 암호화 EBS 기반 PV/PVC와 SSM 관리 경로를 구성해 데이터 보존과 접근 경계를 설계했습니다.</li><li>CPU 기준 HPA와 Prometheus–Grafana를 연결해 Pod 수·요청량·응답 시간·메시지 저장 완료 이벤트를 함께 관측했습니다.</li></ul></div><div class="verification"><span>확인한 동작</span><p>부하에 따라 Backend Pod 2 → 6 → 2 변화<br>MQTT 전송·저장 완료 이벤트 각 100회</p></div><details><summary>설계 판단과 검증 범위</summary><div class="detail-body"><p><b>학습 목적에 맞춘 배치와 접근</b><br>Private Subnet의 Worker에 PostgreSQL Pod와 EBS 기반 PV/PVC를 배치했습니다. 인터넷 인바운드는 열지 않고 SSM으로 접속하며, Docker Hub 이미지를 배포에 사용했습니다.</p><p class="scope">기존 팀 프로젝트의 Frontend·Backend를 보완하고 인프라는 새로 작성했습니다. HTTP 이력 조회 중심의 짧은 부하 시험이며, 이벤트 카운트만으로 메시지별 무손실을 보장하지 않습니다. 노드 장애 전환·백업 복원·CI/CD는 후속 과제입니다.</p></div></details><div class="project-links"><a href="https://github.com/LSYKR/MQTT" target="_blank" rel="noopener noreferrer">GitHub 저장소</a><a href="https://app.notion.com/p/AWS-Kubernetes-3f60dab122128130953ce3896f579a12" target="_blank" rel="noopener noreferrer">상세 포트폴리오</a></div></article>
-<article class="project"><div class="project-title"><div><p class="project-kind">팀 프로젝트 · 인프라 자동화</p><h3>GreenOps</h3></div><p class="date">2025.11 — 2025.12</p></div><p class="project-desc">유휴 서버의 상태를 관측하고, 경고와 중지 요청으로 연결합니다.</p><div class="facts"><div><span>팀 / 역할</span><p>4인 · 조장<br>아키텍처·Terraform·모니터링</p></div><div><span>구성 범위</span><p>대상 EC2 <strong>10대</strong><br>운영 서버 3대</p></div><div><span>대응 정책</span><p><strong>3시간</strong> 경고<br><strong>5시간</strong> 중지 요청</p></div></div><div class="contributions"><h4>핵심 기여</h4><ul><li>네트워크·서버·접근 규칙을 Terraform으로 구성해 자원 간 연결 관계를 코드에서 검토하도록 정리했습니다.</li><li>EC2 태그 기반 자동 발견 구조를 구성하고 Prometheus–Grafana를 연결해 서버 상태를 한 화면에 배치했습니다.</li><li>팀의 유휴 판별 규칙을 단계별 대응에 연결하고, 알림 분기와 EC2 제어의 책임을 분리했습니다.</li></ul></div><details><summary>설계 판단과 기여 범위</summary><div class="detail-body"><p><b>조건과 지속 시간을 함께 평가</b><br>CPU 한 가지 지표만으로 중지 대상을 판단하지 않도록 CPU·메모리·네트워크와 지속 시간을 결합하는 구조를 설계했습니다.</p><p><b>관측과 제어 분리</b><br>Alertmanager는 알림을 분기하고 API Gateway·Lambda는 EC2 중지 API를 호출하도록 구성했습니다.</p><p class="scope">Terraform과 대시보드 레이아웃에는 팀원도 참여했습니다. 판별식·절감 계산식은 팀원 담당이며, 비용·탄소 패널의 추정값은 실측 절감 성과로 제시하지 않습니다.</p></div></details><div class="project-links"><a href="https://app.notion.com/p/GreenOps-3dd0dab1221281668c52e1e822439487" target="_blank" rel="noopener noreferrer">상세 포트폴리오</a></div></article>
-<article class="project"><div class="project-title"><div><p class="project-kind">개인 프로젝트 · 서비스 / AI 연동</p><h3>졸업나침반</h3></div><p class="date">2026.07 — 2026.09</p></div><p class="project-desc">성적표를 졸업요건과 대조하고, 진단 결과를 로컬 AI 상담으로 이어줍니다.</p><div class="project-insight"><span>설계의 중심</span><p><strong>판정은 규칙으로, 설명은 LLM으로.</strong><br>확정할 수 없는 항목은 ‘확인 필요’로 구분합니다.</p></div><div class="contributions"><h4>핵심 기여</h4><ul><li>학번·전공·학생 유형에 맞는 규칙 엔진을 구현해 학점과 필수과목을 계산하고 부족 항목의 근거를 표시했습니다.</li><li>브라우저의 성적표 분석과 서버의 규칙 조회·상담 API를 분리하고, 진단 요약을 로컬 LLM에 전달하도록 연결했습니다.</li><li>결정형 계산으로 수업 충돌과 공강 선호를 반영한 시간표 후보를 만들고, 로컬 시연에서 금요일 공강 요청과 결과를 확인했습니다.</li></ul></div><div class="verification"><span>확인한 동작</span><p>로컬 상담·시간표 조정 시연<br>타입 검사·규칙 검사·빌드 통과 기록 <small>2026.09.28 제공 소스 기준</small></p></div><details><summary>판정 구조와 검증 범위</summary><div class="detail-body"><p><b>자료가 부족할 때 확정하지 않는 구조</b><br>전공·연도별 규칙이 혼용되거나 인정 근거가 부족한 항목을 확정 판정하지 않도록 분리했습니다. 졸업 판정과 시간표 배치는 LLM의 자유 생성에 맡기지 않았습니다.</p><p class="scope">검사 통과는 학생별 판정 정확도를 의미하지 않습니다. 학교 공식 졸업사정 결과 대조와 AWS 운영 검증은 별도 확인 대상입니다. 로컬 상담 동작은 제공 시연으로 확인했습니다.</p></div></details><div class="project-links"><a href="https://github.com/LSYKR/Graduation-Checker" target="_blank" rel="noopener noreferrer">GitHub 저장소</a><a href="https://app.notion.com/p/3c30dab1221280678ea1f9d1f048e79e" target="_blank" rel="noopener noreferrer">상세 포트폴리오</a></div></article>
-
+<section id="intro" class="intro">
+  <p class="eyebrow">CLOUD &amp; PLATFORM ENGINEERING</p>
+  <h1>데이터센터에서 배운 운영 원칙을<br><em>클라우드에 적용합니다.</em></h1>
+  <p class="lede">Microsoft 데이터센터에서 작업 기록을 활용해 자산 실사 동선을 줄였습니다. <br>AWS에서는 인프라 구성을 코드로 관리하고, 부하에 따라 서비스를 자동으로 확장합니다.</p>
+  <div class="contacts">
+    <a href="mailto:zhzhzhgkgk@naver.com">zhzhzhgkgk@naver.com</a>
+    <a href="https://github.com/LSYKR" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://app.notion.com/p/3dd0dab12212801cabf6c1a87b7723f8" target="_blank" rel="noopener noreferrer">Notion</a>
+  </div>
 </section>
-
-<section id="skills"><div class="section-head"><h2>기술</h2><span>TOOLS IN PRACTICE</span></div><div class="skill-row"><h3>인프라·자동화</h3><div class="tags"><span>AWS</span><span>Terraform</span><span>Ansible</span><span>Docker</span><span>Kubernetes</span><span>K3s</span></div></div><div class="skill-row"><h3>모니터링</h3><div class="tags"><span>Prometheus</span><span>Grafana</span><span>Alertmanager</span></div></div><div class="skill-row"><h3>프로그래밍</h3><div class="tags"><span>Python</span><span>C</span></div></div></section>
-<section id="education"><div class="section-head"><h2>학력·교육</h2><span>EDUCATION</span></div><div class="education-row"><div><h3>한국해양대학교</h3><p>컴퓨터공학 전공</p></div><span>2027.02 졸업</span></div><div class="education-row"><div><h3>Microsoft Datacenter Academy</h3><p>Linux · AWS · Docker · Kubernetes · Terraform · Ansible 실습</p></div><span>2025.12 수료</span></div><div class="education-row"><div><h3>TOEIC</h3><p>790점 · 수험번호 116375</p></div><span>2023.11.26</span></div></section>
-<section id="certifications"><div class="section-head"><h2>자격증</h2><span>CERTIFICATIONS</span></div>
-<div class="education-row"><div><h3>컴퓨터활용능력 2급</h3><p>자격번호: 16-K9-015170</p></div><span>2016.03.11 합격</span></div>
-<div class="education-row"><div><h3>워드프로세서 1급</h3><p>자격번호: 11-I9-049190</p></div><span>2011.07.01 합격</span></div>
-<div class="education-row"><div><h3>정보처리기능사</h3><p>자격번호: 18824550013D</p></div><span>2018.02.28 합격</span></div>
+<section id="experience">
+  <div class="section-head"><h2>경력</h2><span>EXPERIENCE</span></div>
+  <article class="experience">
+    <div class="experience-top">
+      <div><h3>Microsoft Korea</h3><p>Datacenter Technician Intern · CO+I · 부산</p></div>
+      <span class="date">2026.02 — 2026.05</span>
+    </div>
+    <p class="experience-text">작업 티켓과 표준 절차에 따라 서버 하드웨어 장애에 대응하고 장비 설치·철거와 물리 자산 실사를 수행했습니다.</p>
+    <div class="metric">
+      <strong>약 4.7<span>배</span></strong>
+      <div><b>자산 실사 처리 효율</b>
+        <p>기존에는 실사 때마다 모든 랙을 순회했습니다. 최근 일주일간의 작업 티켓에서 장비 위치를 추려 해당 랙을 중심으로 점검하는 방식을 제안하고 적용했습니다.</p>
+        <small>비교 기준  ·  동일한 실사 업무의 개선 전 소요 시간 ÷ 개선 후 소요 시간</small>
+      </div>
+    </div>
+  </article>
+  <article class="experience secondary">
+    <div class="experience-top">
+      <div><h3>Nike Korea</h3><p>김해 유나이트 · 주말 정규직 · 고객 응대 및 상품 판매</p></div>
+      <span class="date">2024.01 — 2025.08</span>
+    </div>
+  </article>
+</section>
+<section id="projects">
+  <div class="section-head"><h2>프로젝트</h2><span>SELECTED WORK / 04</span></div>
+  <nav class="project-index" aria-label="프로젝트 바로가기">
+    <a href="#kubernetes">AWS Kubernetes</a><a href="#greenops">GreenOps</a><a href="#tikitaka">티키타카</a><a href="#graduation">졸업나침반</a>
+  </nav>
+  <article id="kubernetes" class="project">
+    <div class="project-title">
+      <div><p class="project-kind">개인 프로젝트 · 클라우드 인프라</p><h3>AWS Kubernetes 채팅 플랫폼</h3></div>
+      <p class="date">2026.10</p>
+    </div>
+    <p class="project-desc">교육 과정에서 팀으로 개발하던 MQTT 채팅 서비스를 이어받아 앱을 보완하고, AWS에서 배포와 자동 확장을 직접 검증했습니다.</p>
+    <div class="facts">
+      <div><span>클러스터</span><p>EC2 <strong>3대</strong> · K3s<br>제어 노드 1대, 워커 2대</p></div>
+      <div><span>부하 테스트</span><p>Pod <strong>2 → 6 → 2</strong><br>CPU 기준 HPA</p></div>
+      <div><span>저장 확인</span><p>MQTT 전송 <strong>100회</strong><br>저장 완료 이벤트 100회</p></div>
+    </div>
+    <div class="contributions">
+      <h4>핵심 기여</h4>
+      <ul>
+        <li>Terraform으로 VPC·EC2·EBS를 구성하고 Ansible로 K3s 설치부터 노드 연결과 앱 배포까지 자동화했습니다.</li>
+        <li>PostgreSQL을 프라이빗 서브넷의 워커에 배치하고 암호화한 EBS를 연결했습니다. 관리자는 AWS Systems Manager로 접속하도록 구성했습니다.</li>
+        <li>Prometheus와 Grafana로 요청 처리량, 응답 시간, Pod 수를 함께 추적했습니다. 부하가 사라지자 Pod가 6개에서 4개, 다시 2개로 줄었습니다.</li>
+      </ul>
+    </div>
+    <details>
+      <summary>메시지 처리와 부하 테스트 결과</summary>
+      <div class="detail-body">
+        <p>여러 Pod가 메시지를 나눠 처리하도록 MQTT 공유 구독을 적용하고, 같은 메시지가 다시 들어왔을 때 중복 저장을 막는 로직을 구현했습니다.</p>
+        <p class="scope">채팅 이력 조회 부하를 초당 600건으로 설정했고, 실제 완료된 요청은 관측 시점 기준 최대 초당 약 444건이었습니다. MQTT 수치는 전송 및 저장 완료 이벤트의 집계값으로, 개별 메시지의 무손실 여부는 별도 검증이 필요합니다.</p>
+      </div>
+    </details>
+    <div class="project-links">
+      <a href="https://github.com/LSYKR/MQTT" target="_blank" rel="noopener noreferrer" aria-label="AWS Kubernetes 채팅 플랫폼 GitHub 저장소">GitHub 저장소</a>
+      <a href="https://app.notion.com/p/AWS-Kubernetes-3f60dab122128130953ce3896f579a12" target="_blank" rel="noopener noreferrer" aria-label="AWS Kubernetes 채팅 플랫폼 상세 포트폴리오">상세 포트폴리오</a>
+    </div>
+  </article>
+  <article id="greenops" class="project">
+    <div class="project-title">
+      <div><p class="project-kind">4인 팀 프로젝트 · 팀장 · AWS 운영 자동화</p><h3>GreenOps</h3></div>
+      <p class="date">2025.11 — 2025.12</p>
+    </div>
+    <p class="project-desc">사용량이 낮은 EC2를 찾아 먼저 경고하고, 유휴 상태가 계속되면 중지를 요청하는 흐름을 설계했습니다.</p>
+    <div class="facts">
+      <div><span>모니터링 대상</span><p>EC2 <strong>10대</strong><br>운영 서버 별도 3대</p></div>
+      <div><span>경고</span><p>유휴 <strong>3시간</strong><br>Alertmanager 알림</p></div>
+      <div><span>중지 요청</span><p>유휴 <strong>5시간</strong><br>API Gateway · Lambda</p></div>
+    </div>
+    <div class="contributions">
+      <h4>핵심 기여</h4>
+      <ul>
+        <li>팀원별 역할을 나누고 AWS 아키텍처를 설계했습니다. 네트워크와 서버, 접근 규칙을 Terraform으로 팀원과 함께 구성했습니다.</li>
+        <li>EC2 태그로 수집 대상을 자동으로 찾도록 구성하고 Prometheus를 Grafana에 연결했습니다. 팀원과 함께 서버 상태와 전력·탄소·비용 추정치를 표시하는 대시보드를 만들었습니다.</li>
+        <li>일시적으로 CPU 사용량이 낮아진 서버가 중지되지 않도록 메모리와 네트워크 사용량, 지속 시간도 함께 고려했습니다.</li>
+      </ul>
+    </div>
+    <details>
+      <summary>중지 요청 경로와 팀 내 역할</summary>
+      <div class="detail-body">
+        <p>Alertmanager가 경고와 중지 요청을 구분합니다. 중지 요청은 API Gateway를 거쳐 Lambda가 EC2 중지 API를 호출하도록 설계했습니다.</p>
+        <p class="scope">유휴 판별식과 절감량 계산식은 팀원이 작성했습니다. 대시보드의 전력·탄소·비용은 모델로 추정한 값이며, 청구서나 전력계로 실제 절감량을 측정하지는 않았습니다.</p>
+      </div>
+    </details>
+    <div class="project-links">
+      <a href="https://app.notion.com/p/GreenOps-3dd0dab1221281668c52e1e822439487" target="_blank" rel="noopener noreferrer" aria-label="GreenOps 상세 포트폴리오">상세 포트폴리오</a>
+    </div>
+  </article>
+  <article id="tikitaka" class="project">
+    <div class="project-title">
+      <div><p class="project-kind">개인 프로젝트 · LLM 기반 티켓 업무 처리 시스템</p><h3>티키타카</h3></div>
+      <p class="date">2026.10 — 2026.12</p>
+    </div>
+    <p class="project-desc">데이터센터에서 작업 티켓에 연결된 가이드를 따라 서버를 점검했습니다. 이 방식을 노트북 A/S에 적용해 고객 접수부터 담당자 배정, 수리 이력 조회까지 데모로 구현했습니다.</p>
+    <div class="facts">
+      <div><span>요청 분류</span><p><strong>28 / 30건</strong> 일치<br>모의 접수 기준</p></div>
+      <div><span>작업 가이드</span><p>문서 <strong>8종</strong> 검색<br>후보 최대 4개 비교</p></div>
+      <div><span>담당자 배정</span><p><strong>11 / 22건</strong> 확정<br>집계 시점 기준</p></div>
+    </div>
+    <div class="contributions">
+      <h4>핵심 기여</h4>
+      <ul>
+        <li>Qwen3-4B에 QLoRA를 적용해 고객의 증상 설명에서 점검 대상을 분류했습니다. 고장 원인과 부품 교체 여부는 작업자가 판단하도록 했습니다.</li>
+        <li>RAG로 작업 가이드를 검색하고, 증상이 불명확하면 숙련된 담당자에게 직접 조사를 요청하도록 설계했습니다.</li>
+        <li>AI 에이전트가 지점·기술 등급·일정을 조회하고 배정을 요청하도록 구현했습니다. 실패한 요청의 재시도로 신규 티켓이 밀려, 첫 배정을 기다리는 티켓부터 처리하도록 순서를 바꿨습니다.</li>
+      </ul>
+    </div>
+    <details>
+      <summary>분류 실험과 배정 대기열 개선 결과</summary>
+      <div class="detail-body">
+        <p>접수 사례 48건을 학습에 사용했습니다. 최종 발표 기준 검증 12건 중 작업 후보가 일치한 건수는 추가 학습 전후 모두 11건이었습니다. 별도 모의 접수 30건 중 28건에서 필요한 작업을 모두 맞혔습니다.</p>
+        <p class="scope">한 건의 접수에서 여러 작업 티켓이 생길 수 있습니다. 대기열을 수정한 뒤 22건 모두 첫 배정을 시도했습니다. 집계 시점에 11건은 배정이 확정됐고 나머지 11건은 대기 또는 실패 상태였습니다.</p>
+      </div>
+    </details>
+    <div class="project-links">
+      <a href="https://app.notion.com/p/3ff0dab1221281f28da4d4838af1ad48" target="_blank" rel="noopener noreferrer" aria-label="티키타카 상세 포트폴리오">상세 포트폴리오</a>
+    </div>
+  </article>
+  <article id="graduation" class="project">
+    <div class="project-title">
+      <div><p class="project-kind">개인 프로젝트 · 졸업요건 진단 및 시간표 추천</p><h3>졸업나침반</h3></div>
+      <p class="date">2026.07 — 2026.09</p>
+    </div>
+    <p class="project-desc">편입 후 부족한 학점과 수강할 과목을 일일이 대조했던 경험에서 시작했습니다. 성적표를 올리면 남은 졸업요건을 확인하고 희망 공강일에 맞춰 시간표를 짤 수 있습니다.</p>
+    <div class="project-insight"><span>상담 예시</span><p><strong>“금요일을 비우고 시간표를 짜고 싶어요.”</strong><br>남은 요건과 개설 강좌를 대조해 이미 이수한 과목과 시간이 겹치는 분반을 제외하고, 공강일과 최대 학점을 반영한 후보를 제시합니다.</p></div>
+    <div class="contributions">
+      <h4>핵심 기여</h4>
+      <ul>
+        <li>SheetJS로 성적표를 읽고 학번·전공·입학 유형에 따라 부족 학점과 미이수 필수과목을 계산했습니다. 편입 인정 여부가 불분명한 항목은 ‘확인 필요’로 표시했습니다.</li>
+        <li>로컬 LLM으로 전공·교양 수강 계획을 상담하고, 졸업요건 판정과 시간표 배치는 규칙 엔진이 맡도록 분리했습니다.</li>
+      </ul>
+    </div>
+    <div class="verification"><span>시연 결과</span><p>2026년 2학기 개설 강좌로 금요일 공강 요청을 반영한 시간표 후보를 확인했습니다.</p></div>
+    <details>
+      <summary>성적표 처리와 검증 범위</summary>
+      <div class="detail-body">
+        <p>브라우저에서 성적표를 분석하고 서버에서 교육과정 규칙을 조회합니다. 로컬 LLM에는 진단 요약을 전달해 결과를 설명하도록 했습니다.</p>
+        <p class="scope">타입 검사, 규칙 검사와 빌드를 통과했습니다. 편입 학점 인정이나 최종 졸업 여부는 학교 확인이 필요하며 실제 수강신청 가능 여부는 별도로 확인해야 합니다.</p>
+      </div>
+    </details>
+    <div class="project-links">
+      <a href="https://github.com/LSYKR/Graduation-Checker" target="_blank" rel="noopener noreferrer" aria-label="졸업나침반 GitHub 저장소">GitHub 저장소</a>
+      <a href="https://app.notion.com/p/3c30dab1221280678ea1f9d1f048e79e" target="_blank" rel="noopener noreferrer" aria-label="졸업나침반 상세 포트폴리오">상세 포트폴리오</a>
+    </div>
+  </article>
+</section>
+<section id="skills">
+  <div class="section-head"><h2>기술</h2><span>TOOLS IN PRACTICE</span></div>
+  <div class="skill-row"><h3>인프라·자동화</h3><div class="tags"><span>Linux</span><span>AWS</span><span>Terraform</span><span>Ansible</span><span>Docker</span><span>Kubernetes (K3s)</span></div></div>
+  <div class="skill-row"><h3>모니터링</h3><div class="tags"><span>Prometheus</span><span>Grafana</span><span>Alertmanager</span></div></div>
+  <div class="skill-row"><h3>언어·프레임워크</h3><div class="tags"><span>Python</span><span>TypeScript</span><span>C</span><span>Node.js</span><span>React</span><span>Next.js</span></div></div>
+  <div class="skill-row"><h3>데이터·메시징</h3><div class="tags"><span>PostgreSQL</span><span>Redis</span><span>MQTT</span></div></div>
+  <div class="skill-row"><h3>LLM 응용</h3><div class="tags"><span>Qwen3-4B</span><span>QLoRA</span><span>RAG</span><span>Tool Calling</span></div></div>
+</section>
+<section id="education">
+  <div class="section-head"><h2>학력·교육</h2><span>EDUCATION</span></div>
+  <div class="education-row"><div><h3>한국해양대학교</h3><p>컴퓨터공학 전공 · 2024년 3학년 편입</p></div><span>2027.02 졸업 예정</span></div>
+  <div class="education-row"><div><h3>Microsoft Datacenter Academy</h3><p>Linux · AWS · Docker · Kubernetes · Terraform · Ansible 실습</p></div><span>2025.12 수료</span></div>
+</section>
+<section id="certifications">
+  <div class="section-head"><h2>자격증</h2><span>CERTIFICATIONS</span></div>
+  <div class="education-row"><h3>정보처리기능사</h3><span>2018.02 취득</span></div>
+  <div class="education-row"><h3>컴퓨터활용능력 2급</h3><span>2016.03 취득</span></div>
+  <div class="education-row"><h3>워드프로세서 1급</h3><span>2011.07 취득</span></div>
 </section>
 <footer><span>이세윤 · 이력서 / 포트폴리오</span><a href="#intro">맨 위로</a></footer>
 </main></div>
-<script>const navLinks=[...document.querySelectorAll('nav a')];const sections=[...document.querySelectorAll('main>section')];const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){navLinks.forEach(a=>{const on=a.hash==='#'+entry.target.id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}}},{rootMargin:'-15% 0px -65% 0px'});sections.forEach(s=>observer.observe(s));</script>
-</body></html>
+<script>
+const navLinks = [...document.querySelectorAll('.rail nav a')];
+const sections = navLinks.map(link => document.querySelector(link.hash));
+function updateSection() {
+  const last = Math.ceil(window.scrollY + innerHeight) >= document.documentElement.scrollHeight - 1;
+  const target = sections.findIndex(section => '#' + section.id === location.hash);
+  let active = 0;
+  sections.forEach((section,i) => {
+    if (section.getBoundingClientRect().top <= 155) active = i;
+  });
+  if (last) active = target > active ? target : sections.length - 1;
+  navLinks.forEach((link, index) => {
+    link.classList.toggle('active', index === active);
+    if (index === active) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+}
+addEventListener('scroll', updateSection, {passive: true});
+addEventListener('resize', updateSection);
+addEventListener('load', updateSection);
+addEventListener('hashchange', updateSection);
+updateSection();
+</script>
+</body>
+</html>
