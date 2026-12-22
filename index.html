@@ -6,7 +6,7 @@
 <meta name="description" content="이세윤의 Microsoft 데이터센터 운영 경험과 AWS Kubernetes 채팅 플랫폼, GreenOps, 티키타카, 졸업나침반 프로젝트를 소개합니다.">
 <meta name="theme-color" content="#173e45">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23173e45'/%3E%3Cpath d='M9 10h14v4H9zm0 8h14v4H9z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261222">
+<link rel="stylesheet" href="style.css?v=20261222-2">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
@@ -16,8 +16,8 @@
 <main id="main">
 <section id="intro" class="intro">
   <p class="eyebrow">ENGINEERING PORTFOLIO</p>
-  <h1>동료의 시간을 아끼는<br><em>기술을 만들고 싶습니다.</em></h1>
-  <p class="lede">업무를 단계별로 나눠 어디서 시간이 오래 걸리는지 살핍니다. <br>사람의 판단이 필요한 부분은 남겨 두고, 반복되는 절차는 코드로 옮깁니다.</p>
+  <h1>결과를 장담할 수 없어도<br><em>도전을 미루지 않습니다.</em></h1>
+  <p class="lede">팀 프로젝트에서 완성하지 못한 채팅 서비스를 다시 개발해 배포와 부하 테스트까지 마쳤습니다. <br>막힐 때는 동료들과 각자 시도한 방법을 나누고, 혼자서는 놓쳤던 단서를 함께 찾습니다.</p>
   <div class="contacts">
     <a href="mailto:zhzhzhgkgk@naver.com">zhzhzhgkgk@naver.com</a>
     <a href="https://github.com/LSYKR" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -50,69 +50,11 @@
 <section id="projects">
   <div class="section-head"><h2>프로젝트</h2><span>SELECTED WORK / 04</span></div>
   <nav class="project-index" aria-label="프로젝트 바로가기">
-    <a href="#kubernetes">AWS Kubernetes</a><a href="#greenops">GreenOps</a><a href="#tikitaka">티키타카</a><a href="#graduation">졸업나침반</a>
+    <a href="#tikitaka">티키타카</a>
+    <a href="#graduation">졸업나침반</a>
+    <a href="#greenops">GreenOps</a>
+    <a href="#kubernetes">AWS Kubernetes</a>
   </nav>
-  <article id="kubernetes" class="project">
-    <div class="project-title">
-      <div><p class="project-kind">개인 프로젝트 · 클라우드 인프라</p><h3>AWS Kubernetes 채팅 플랫폼</h3></div>
-      <p class="date">2026.10</p>
-    </div>
-    <p class="project-desc">교육 과정에서 팀으로 개발하던 MQTT 채팅 서비스를 이어받아 앱을 보완하고, AWS에서 배포와 자동 확장을 직접 검증했습니다.</p>
-    <div class="facts">
-      <div><span>클러스터</span><p>EC2 <strong>3대</strong> · K3s<br>제어 노드 1대, 워커 2대</p></div>
-      <div><span>부하 테스트</span><p>Pod <strong>2 → 6 → 2</strong><br>CPU 기준 HPA</p></div>
-      <div><span>저장 확인</span><p>MQTT 전송 <strong>100회</strong><br>저장 완료 이벤트 100회</p></div>
-    </div>
-    <div class="contributions">
-      <h4>핵심 기여</h4>
-      <ul>
-        <li>Terraform으로 VPC·EC2·EBS를 구성하고 Ansible로 K3s 설치부터 노드 연결과 앱 배포까지 자동화했습니다.</li>
-        <li>PostgreSQL을 프라이빗 서브넷의 워커에 배치하고 암호화한 EBS를 연결했습니다. 관리자는 AWS Systems Manager로 접속하도록 구성했습니다.</li>
-        <li>Prometheus와 Grafana로 요청 처리량, 응답 시간, Pod 수를 함께 추적했습니다. 부하가 사라지자 Pod가 6개에서 4개, 다시 2개로 줄었습니다.</li>
-      </ul>
-    </div>
-    <details>
-      <summary>메시지 처리와 부하 테스트 결과</summary>
-      <div class="detail-body">
-        <p>여러 Pod가 메시지를 나눠 처리하도록 MQTT 공유 구독을 적용하고, 같은 메시지가 다시 들어왔을 때 중복 저장을 막는 로직을 구현했습니다.</p>
-        <p class="scope">채팅 이력 조회 부하를 초당 600건으로 설정했고, 실제 완료된 요청은 관측 시점 기준 최대 초당 약 444건이었습니다. MQTT 수치는 전송 및 저장 완료 이벤트의 집계값으로, 개별 메시지의 무손실 여부는 별도 검증이 필요합니다.</p>
-      </div>
-    </details>
-    <div class="project-links">
-      <a href="https://github.com/LSYKR/MQTT" target="_blank" rel="noopener noreferrer" aria-label="AWS Kubernetes 채팅 플랫폼 GitHub 저장소">GitHub 저장소</a>
-      <a href="https://app.notion.com/p/AWS-Kubernetes-3f60dab122128130953ce3896f579a12" target="_blank" rel="noopener noreferrer" aria-label="AWS Kubernetes 채팅 플랫폼 상세 포트폴리오">상세 포트폴리오</a>
-    </div>
-  </article>
-  <article id="greenops" class="project">
-    <div class="project-title">
-      <div><p class="project-kind">4인 팀 프로젝트 · 팀장 · AWS 운영 자동화</p><h3>GreenOps</h3></div>
-      <p class="date">2025.11 — 2025.12</p>
-    </div>
-    <p class="project-desc">사용량이 낮은 EC2를 찾아 먼저 경고하고, 유휴 상태가 계속되면 중지를 요청하는 흐름을 설계했습니다.</p>
-    <div class="facts">
-      <div><span>모니터링 대상</span><p>EC2 <strong>10대</strong><br>운영 서버 별도 3대</p></div>
-      <div><span>경고</span><p>유휴 <strong>3시간</strong><br>Alertmanager 알림</p></div>
-      <div><span>중지 요청</span><p>유휴 <strong>5시간</strong><br>API Gateway · Lambda</p></div>
-    </div>
-    <div class="contributions">
-      <h4>핵심 기여</h4>
-      <ul>
-        <li>팀원별 역할을 나누고 AWS 아키텍처를 설계했습니다. 네트워크와 서버, 접근 규칙을 Terraform으로 팀원과 함께 구성했습니다.</li>
-        <li>EC2 태그로 수집 대상을 자동으로 찾도록 구성하고 Prometheus를 Grafana에 연결했습니다. 팀원과 함께 서버 상태와 전력·탄소·비용 추정치를 표시하는 대시보드를 만들었습니다.</li>
-        <li>일시적으로 CPU 사용량이 낮아진 서버가 중지되지 않도록 메모리와 네트워크 사용량, 지속 시간도 함께 고려했습니다.</li>
-      </ul>
-    </div>
-    <details>
-      <summary>중지 요청 경로와 팀 내 역할</summary>
-      <div class="detail-body">
-        <p>Alertmanager가 경고와 중지 요청을 구분합니다. 중지 요청은 API Gateway를 거쳐 Lambda가 EC2 중지 API를 호출하도록 설계했습니다.</p>
-        <p class="scope">유휴 판별식과 절감량 계산식은 팀원이 작성했습니다. 대시보드의 전력·탄소·비용은 모델로 추정한 값이며, 청구서나 전력계로 실제 절감량을 측정하지는 않았습니다.</p>
-      </div>
-    </details>
-    <div class="project-links">
-      <a href="https://app.notion.com/p/GreenOps-3dd0dab1221281668c52e1e822439487" target="_blank" rel="noopener noreferrer" aria-label="GreenOps 상세 포트폴리오">상세 포트폴리오</a>
-    </div>
-  </article>
   <article id="tikitaka" class="project">
     <div class="project-title">
       <div><p class="project-kind">개인 프로젝트 · LLM 기반 티켓 업무 처리 시스템</p><h3>티키타카</h3></div>
@@ -170,14 +112,74 @@
       <a href="https://app.notion.com/p/3c30dab1221280678ea1f9d1f048e79e" target="_blank" rel="noopener noreferrer" aria-label="졸업나침반 상세 포트폴리오">상세 포트폴리오</a>
     </div>
   </article>
+  <article id="greenops" class="project">
+    <div class="project-title">
+      <div><p class="project-kind">4인 팀 프로젝트 · 팀장 · AWS 운영 자동화</p><h3>GreenOps</h3></div>
+      <p class="date">2025.11 — 2025.12</p>
+    </div>
+    <p class="project-desc">사용량이 낮은 EC2를 찾아 먼저 경고하고, 유휴 상태가 계속되면 중지를 요청하는 흐름을 설계했습니다.</p>
+    <div class="facts">
+      <div><span>모니터링 대상</span><p>EC2 <strong>10대</strong><br>운영 서버 별도 3대</p></div>
+      <div><span>경고</span><p>유휴 <strong>3시간</strong><br>Alertmanager 알림</p></div>
+      <div><span>중지 요청</span><p>유휴 <strong>5시간</strong><br>API Gateway · Lambda</p></div>
+    </div>
+    <div class="contributions">
+      <h4>핵심 기여</h4>
+      <ul>
+        <li>팀원별 역할을 나누고 AWS 아키텍처를 설계했습니다. 네트워크와 서버, 접근 규칙을 Terraform으로 팀원과 함께 구성했습니다.</li>
+        <li>EC2 태그로 수집 대상을 자동으로 찾도록 구성하고 Prometheus를 Grafana에 연결했습니다. 팀원과 함께 서버 상태와 전력·탄소·비용 추정치를 표시하는 대시보드를 만들었습니다.</li>
+        <li>일시적으로 CPU 사용량이 낮아진 서버가 중지되지 않도록 메모리와 네트워크 사용량, 지속 시간도 함께 고려했습니다.</li>
+      </ul>
+    </div>
+    <details>
+      <summary>중지 요청 경로와 팀 내 역할</summary>
+      <div class="detail-body">
+        <p>Alertmanager가 경고와 중지 요청을 구분합니다. 중지 요청은 API Gateway를 거쳐 Lambda가 EC2 중지 API를 호출하도록 설계했습니다.</p>
+        <p class="scope">유휴 판별식과 절감량 계산식은 팀원이 작성했습니다. 대시보드의 전력·탄소·비용은 모델로 추정한 값이며, 청구서나 전력계로 실제 절감량을 측정하지는 않았습니다.</p>
+      </div>
+    </details>
+    <div class="project-links">
+      <a href="https://app.notion.com/p/GreenOps-3dd0dab1221281668c52e1e822439487" target="_blank" rel="noopener noreferrer" aria-label="GreenOps 상세 포트폴리오">상세 포트폴리오</a>
+    </div>
+  </article>
+  <article id="kubernetes" class="project">
+    <div class="project-title">
+      <div><p class="project-kind">개인 프로젝트 · 클라우드 인프라</p><h3>AWS Kubernetes 채팅 플랫폼</h3></div>
+      <p class="date">2026.10</p>
+    </div>
+    <p class="project-desc">교육 과정에서 팀으로 개발하던 MQTT 채팅 서비스를 이어받아 앱을 보완하고, AWS에서 배포와 자동 확장을 직접 검증했습니다.</p>
+    <div class="facts">
+      <div><span>클러스터</span><p>EC2 <strong>3대</strong> · K3s<br>제어 노드 1대, 워커 2대</p></div>
+      <div><span>부하 테스트</span><p>Pod <strong>2 → 6 → 2</strong><br>CPU 기준 HPA</p></div>
+      <div><span>저장 확인</span><p>MQTT 전송 <strong>100회</strong><br>저장 완료 이벤트 100회</p></div>
+    </div>
+    <div class="contributions">
+      <h4>핵심 기여</h4>
+      <ul>
+        <li>Terraform으로 VPC·EC2·EBS를 구성하고 Ansible로 K3s 설치부터 노드 연결과 앱 배포까지 자동화했습니다.</li>
+        <li>PostgreSQL을 프라이빗 서브넷의 워커에 배치하고 암호화한 EBS를 연결했습니다. 관리자는 AWS Systems Manager로 접속하도록 구성했습니다.</li>
+        <li>Prometheus와 Grafana로 요청 처리량, 응답 시간, Pod 수를 함께 추적했습니다. 부하가 사라지자 Pod가 6개에서 4개, 다시 2개로 줄었습니다.</li>
+      </ul>
+    </div>
+    <details>
+      <summary>메시지 처리와 부하 테스트 결과</summary>
+      <div class="detail-body">
+        <p>여러 Pod가 메시지를 나눠 처리하도록 MQTT 공유 구독을 적용하고, 같은 메시지가 다시 들어왔을 때 중복 저장을 막는 로직을 구현했습니다.</p>
+        <p class="scope">채팅 이력 조회 부하를 초당 600건으로 설정했고, 실제 완료된 요청은 관측 시점 기준 최대 초당 약 444건이었습니다. MQTT 수치는 전송 및 저장 완료 이벤트의 집계값으로, 개별 메시지의 무손실 여부는 별도 검증이 필요합니다.</p>
+      </div>
+    </details>
+    <div class="project-links">
+      <a href="https://github.com/LSYKR/MQTT" target="_blank" rel="noopener noreferrer" aria-label="AWS Kubernetes 채팅 플랫폼 GitHub 저장소">GitHub 저장소</a>
+      <a href="https://app.notion.com/p/AWS-Kubernetes-3f60dab122128130953ce3896f579a12" target="_blank" rel="noopener noreferrer" aria-label="AWS Kubernetes 채팅 플랫폼 상세 포트폴리오">상세 포트폴리오</a>
+    </div>
+  </article>
 </section>
 <section id="skills">
   <div class="section-head"><h2>기술</h2><span>TOOLS IN PRACTICE</span></div>
   <div class="skill-row"><h3>인프라·자동화</h3><div class="tags"><span>Linux</span><span>AWS</span><span>Terraform</span><span>Ansible</span><span>Docker</span><span>Kubernetes (K3s)</span></div></div>
   <div class="skill-row"><h3>모니터링</h3><div class="tags"><span>Prometheus</span><span>Grafana</span><span>Alertmanager</span></div></div>
-  <div class="skill-row"><h3>언어·프레임워크</h3><div class="tags"><span>Python</span><span>TypeScript</span><span>C</span><span>Node.js</span><span>React</span><span>Next.js</span></div></div>
-  <div class="skill-row"><h3>데이터·메시징</h3><div class="tags"><span>PostgreSQL</span><span>Redis</span><span>MQTT</span></div></div>
-  <div class="skill-row"><h3>LLM 응용</h3><div class="tags"><span>Qwen3-4B</span><span>QLoRA</span><span>RAG</span><span>Tool Calling</span></div></div>
+  <div class="skill-row"><h3>프로그래밍 언어</h3><div class="tags"><span>Python</span><span>C</span></div></div>
+  <div class="skill-row"><h3>LLM 응용</h3><div class="tags"><span>프롬프트 엔지니어링</span><span>QLoRA</span><span>RAG</span><span>Agent</span></div></div>
 </section>
 <section id="education">
   <div class="section-head"><h2>학력·교육</h2><span>EDUCATION</span></div>
